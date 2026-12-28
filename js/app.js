@@ -542,7 +542,7 @@
             <div>
               <span class="eyebrow" style="color:#f4c6a8;">Private Dispatches</span>
               <h2 class="serif" style="font-size:clamp(1.7rem,3vw,2.3rem);font-weight:500;line-height:1.15;margin-bottom:10px;">Receive secret hotel drops &amp; 10% off your first trip.</h2>
-              <p style="color:rgba(255,255,255,0.75);font-size:14.5px;">Join 18,000+ readers getting seasonal itineraries and early-bird savings. Use code <strong style="color:#fff;">SOLSTICE10</strong> at checkout.</p>
+              <p style="color:rgba(255,255,255,0.75);font-size:14.5px;">Join 18,000+ readers getting seasonal itineraries and early-bird savings. Use code <strong style="color:#fff;">YUVRAJ10</strong> at checkout.</p>
             </div>
             <form class="newsletter-form" id="newsletter-form">
               <input type="email" id="newsletter-email" placeholder="you@example.com" required />
@@ -581,7 +581,7 @@
         saveState();
       }
       e.target.reset();
-      showToast('Subscribed! Use promo code SOLSTICE10 for 10% off.', 'success');
+      showToast('Subscribed! Use promo code YUVRAJ10 for 10% off.', 'success');
     });
   }
 
@@ -1064,7 +1064,7 @@
                 <div id="sum-meta" style="font-size:12.5px;color:var(--ink-muted);margin-bottom:16px;"></div>
 
                 <div style="display:flex;gap:8px;margin-bottom:16px;">
-                  <input class="input" id="bk-promo" placeholder="Promo code (SOLSTICE10)" style="padding:9px 12px;font-size:13px;" />
+                  <input class="input" id="bk-promo" placeholder="Promo code (YUVRAJ10)" style="padding:9px 12px;font-size:13px;" />
                   <button type="button" class="btn btn-outline btn-sm" id="bk-promo-btn">Apply</button>
                 </div>
                 <div id="promo-msg" style="font-size:12px;margin:-10px 0 12px;"></div>
@@ -1205,7 +1205,7 @@
       } else {
         appliedPromo = null;
         msg.style.color = 'var(--danger)';
-        msg.textContent = 'Invalid or inactive promo code. Try SOLSTICE10.';
+        msg.textContent = 'Invalid or inactive promo code. Try YUVRAJ10.';
       }
       recalc();
     });
@@ -1352,7 +1352,7 @@
           <div class="credit-card-preview">
             <div style="display:flex;justify-content:space-between;align-items:center;">
               <div class="cc-chip"></div>
-              <span style="font-weight:700;font-size:13px;letter-spacing:0.08em;">SOLSTICE PAY</span>
+              <span style="font-weight:700;font-size:13px;letter-spacing:0.08em;">YUVRAJ PAY</span>
             </div>
             <div class="cc-number" id="cc-prev-num">•••• •••• •••• 4242</div>
             <div class="cc-bottom">

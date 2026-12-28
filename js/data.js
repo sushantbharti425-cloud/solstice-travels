@@ -564,15 +564,15 @@
       bookings: structuredClone(DEFAULT_BOOKINGS),
       inquiries: structuredClone(DEFAULT_INQUIRIES),
       promos: structuredClone(DEFAULT_PROMOS),
-      subscribers: ['traveler@solsticetravels.in'],
+      subscribers: ['traveler@yuvrajtravelagency.in'],
       wishlist: ['pkg-santorini'],
       pendingBooking: null,
       bookingDraft: null,
-      adminAuth: { username: 'admin', password: 'solstice2026', loggedIn: false },
+      adminAuth: { username: 'admin', password: 'yuvraj2026', loggedIn: false },
       chatHistory: [
         {
           role: 'bot',
-          text: 'Hello! I am Aria, your personal Solstice travel concierge. Tell me your destination, budget, travel style, or booking ID (like SOL-2026-4812) and I will help right away.',
+          text: 'Hello! I am Aria, your personal Yuvraj Travel Agency concierge. Tell me your destination, budget, travel style, or booking ID (like SOL-2026-4812) and I will help right away.',
           cards: []
         }
       ]

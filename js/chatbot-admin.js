@@ -365,7 +365,7 @@
       <div class="admin-layout">
         <aside class="admin-sidebar">
           <div style="padding:4px 12px 18px;border-bottom:1px solid rgba(255,255,255,0.12);margin-bottom:10px;">
-            <div style="font-weight:700;color:#fff;font-size:15px;">Solstice Admin</div>
+            <div style="font-weight:700;color:#fff;font-size:15px;">Yuvraj Admin</div>
             <div style="font-size:11.5px;color:rgba(255,255,255,0.6);">Signed in as ${esc(state.adminAuth.username)}</div>
           </div>
           <button class="admin-nav-btn ${activeTab === 'overview' ? 'active' : ''}" data-atab="overview">Overview &amp; KPIs</button>
